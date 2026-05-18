@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jira": {
+      "type": "stdio",
+      "command": "sh",
+      "args": ["-c", "set -a && . /Users/lokendra.pushpaj/Desktop/JiraXClaude_Code/.env && set +a && ATLASSIAN_BASE_URL=\"$JIRA_URL\" ATLASSIAN_EMAIL=\"$JIRA_USERNAME\" ATLASSIAN_API_TOKEN=\"$JIRA_API_TOKEN\" npx mcp-atlassian"]
+    }
+  }
+}
