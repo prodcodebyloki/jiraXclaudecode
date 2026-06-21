@@ -1,2 +1,13 @@
 .env
 .claude/settings.local.json
+
+# agent console docs
+docs/agent_console_updates.md
+docs/agent_console_updates_demo.md
+
+# demo command
+.claude/commands/agent_console_manager_demo.md
+
+# normal files
+.DS_Store
+*.log
